@@ -1,3 +1,7 @@
+> **Mirror backup of [HDO-PRO/Unofficial-HDO-Box-Repo](https://github.com/HDO-PRO/Unofficial-HDO-Box-Repo)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/5e432b49-de08-4b1c-8f87-5a350abe1155" alt="OG HDO Box Banner" width="95%">
